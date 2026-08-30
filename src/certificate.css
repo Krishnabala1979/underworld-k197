@@ -1,0 +1,11 @@
+.certificate{position:relative;padding:0!important;line-height:0;background:#080b0a!important;border:1px solid var(--line)!important;overflow:hidden}
+.certificate:before{display:none!important}
+.certificate-image{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.modal-cert{position:fixed;inset:0;z-index:20;background:#080b0af0;display:grid;place-items:center;padding:24px;overflow:auto}
+.modal-cert .certificate{width:min(1500px,100%);box-shadow:none}
+.modal-cert .certificate-image{max-height:calc(100vh - 48px);width:auto;max-width:100%;cursor:zoom-in}
+.modal-cert .certificate-image.is-zoomed{max-width:none;max-height:none;width:min(1800px,180vw);cursor:zoom-out}
+.cert-controls{position:fixed;top:22px;right:22px;z-index:21;display:flex;gap:7px}
+.cert-controls button{padding:7px 9px;background:#080b0adb;border-color:#8bd9d399;font-size:10px}
+.cert-controls .close{position:static!important;color:var(--cyan)!important;border-color:#8bd9d399!important}
+@media(max-width:700px){.modal-cert{padding:12px}.modal-cert .certificate-image{max-height:calc(100vh - 24px)}.cert-controls{top:16px;right:16px}}
